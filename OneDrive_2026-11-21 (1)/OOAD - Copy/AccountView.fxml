@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="12" prefWidth="600" prefHeight="420" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="AccountController">
+   <padding>
+      <Insets top="20" right="20" bottom="20" left="20" />
+   </padding>
+   <children>
+      <Label fx:id="welcomeLabel" text="Your accounts" />
+      <ComboBox fx:id="accountCombo" promptText="Select an account" maxWidth="Infinity" />
+      <Label fx:id="typeLabel" text="Type: -" />
+      <Label fx:id="balanceLabel" text="Balance: -" />
+      <TextField fx:id="amountField" promptText="Amount in BWP" />
+      <HBox spacing="10">
+         <children>
+            <Button fx:id="depositButton" mnemonicParsing="false" onAction="#handleDeposit" text="Deposit" />
+            <Button fx:id="withdrawButton" mnemonicParsing="false" onAction="#handleWithdraw" text="Withdraw" />
+            <Button fx:id="interestButton" mnemonicParsing="false" onAction="#handleInterest" text="Pay interest" />
+         </children>
+      </HBox>
+      <Label fx:id="statusLabel" text="" />
+   </children>
+</VBox>
